@@ -16,7 +16,7 @@
     "tauri:build:mas": "node ../../scripts/tauri-build.mjs --mas"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.124.0",
+    "@anthropic-ai/sdk": "^1.14.0",
     "@auth0/auth0-react": "^2.24.1",
     "@carbonplan/zarr-layer": "^0.9.0",
     "@cereusdb/standard": "^0.2.0",
