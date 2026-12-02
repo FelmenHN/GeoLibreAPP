@@ -83,7 +83,7 @@
     "s2js": "^1.44.0",
     "shpjs": "^6.2.0",
     "three": "^0.185.1",
-    "webdggrid": "^1.9.0",
+    "webdggrid": "^2.2.1",
     "whitebox-wasm": "^0.5.1"
   },
   "devDependencies": {
